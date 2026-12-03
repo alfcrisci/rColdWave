@@ -27,7 +27,7 @@ plot_cold_season <- function(cw, season, months = c(11, 12, 1, 2, 3),
   }
   rng <- range(c(sub$value, sub$threshold), na.rm = TRUE)
   graphics::plot(sub$date, sub$value, type = "n", ylim = rng,
-                 xlab = "", ylab = "Temperature (°C)", main = main, ...)
+                 xlab = "", ylab = "Temperature (\u00b0C)", main = main, ...)
   cwd <- sub$date[sub$CWDay == 1]
   if (length(cwd)) {
     graphics::rect(cwd - 0.5, rng[1] - 1, cwd + 0.5, rng[2] + 1,
