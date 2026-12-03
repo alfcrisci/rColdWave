@@ -18,7 +18,9 @@ A data.frame with 13514 rows and 9 columns:
   \item{slp}{sea level pressure (hPa)}
 }
 }
-\source{\url{https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00516}}
+\source{
+\url{https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00516}
+}
 \usage{
 firenze_peretola_gsod_1979_2015
 }

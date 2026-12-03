@@ -42,7 +42,7 @@
 #' clim <- create_clim_param_CW(fp, yiniclim = 1981, yfinclim = 2010)
 #' cw <- calculate_CWdays(fp, clim, method = "TMIN",
 #'                        P_intensity = 10, duration = 3)
-#' table(format(cw$date[cw$CWDay == 1], "\%Y"))
+#' table(format(cw$date[cw$CWDay == 1], "%Y"))
 #' @export
 calculate_CWdays <- function(data,
                              clim_array,

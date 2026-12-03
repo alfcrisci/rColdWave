@@ -4,24 +4,40 @@
 \alias{create_clim_param_CW}
 \title{Climatological thresholds for cold-wave detection}
 \usage{
-create_clim_param_CW(data, name = "station", yiniclim = 1981, yfinclim = 2010, PT = c(10, 5, 2), window_days = 15, qtype = 8, save_clim = FALSE)
+create_clim_param_CW(
+  data,
+  name = "station",
+  yiniclim = 1981,
+  yfinclim = 2010,
+  PT = c(10, 5, 2),
+  window_days = 15,
+  qtype = 8,
+  save_clim = FALSE
+)
 }
 \arguments{
 \item{data}{data.frame Daily series with columns \code{date} (YYYY-MM-DD),
-  \code{tmin}, \code{tmax}, \code{tmed} and optionally \code{vmed}
-  (wind speed, m/s).}
+\code{tmin}, \code{tmax}, \code{tmed} and optionally \code{vmed}
+(wind speed, m/s).}
+
 \item{name}{character Name of the location, used only when
-  \code{save_clim = TRUE}.}
+\code{save_clim = TRUE}.}
+
 \item{yiniclim}{numeric First year of the reference period. Default 1981.}
+
 \item{yfinclim}{numeric Last year of the reference period. Default 2010.}
+
 \item{PT}{numeric Low percentiles to compute (in percent). Default
-  \code{c(10, 5, 2)}. The median (50) is always added.}
+\code{c(10, 5, 2)}. The median (50) is always added.}
+
 \item{window_days}{integer Half width (days) of the moving window for the
-  daily climatology. Default 15 (31-day window).}
+daily climatology. Default 15 (31-day window).}
+
 \item{qtype}{integer Quantile algorithm passed to
-  \code{\link[stats]{quantile}}. Default 8 (median-unbiased, as in climdex).}
+\code{\link[stats]{quantile}}. Default 8 (median-unbiased, as in climdex).}
+
 \item{save_clim}{logical If \code{TRUE} saves daily and monthly tables as
-  RDS and CSV in the working directory. Default \code{FALSE}.}
+RDS and CSV in the working directory. Default \code{FALSE}.}
 }
 \value{
 A list with \code{DAYCLIM} (365 rows) and \code{MONCLIM} (12 rows).

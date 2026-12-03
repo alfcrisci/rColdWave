@@ -4,23 +4,37 @@
 \alias{calculate_CWdays}
 \title{Classify cold days and cold-wave days}
 \usage{
-calculate_CWdays(data, clim_array, method = c("TMIN", "TMAX", "TMED", "WCI", "TMINMAX"), P_intensity = 10, duration = 3, time_reference = c("DAY", "MON"), months = c(11, 12, 1, 2, 3))
+calculate_CWdays(
+  data,
+  clim_array,
+  method = c("TMIN", "TMAX", "TMED", "WCI", "TMINMAX"),
+  P_intensity = 10,
+  duration = 3,
+  time_reference = c("DAY", "MON"),
+  months = c(11, 12, 1, 2, 3)
+)
 }
 \arguments{
 \item{data}{data.frame Daily series with columns \code{date}, \code{tmin},
-  \code{tmax}, \code{tmed} and (for method \code{"WCI"}) \code{vmed} in m/s.}
+\code{tmax}, \code{tmed} and (for method \code{"WCI"}) \code{vmed} in m/s.}
+
 \item{clim_array}{Output of \code{\link{create_clim_param_CW}} or one of its
-  data.frames (\code{DAYCLIM} or \code{MONCLIM}).}
+data.frames (\code{DAYCLIM} or \code{MONCLIM}).}
+
 \item{method}{character One of \code{"TMIN"}, \code{"TMAX"},
-  \code{"TMED"}, \code{"WCI"}, \code{"TMINMAX"}. Default \code{"TMIN"}.}
+\code{"TMED"}, \code{"WCI"}, \code{"TMINMAX"}. Default \code{"TMIN"}.}
+
 \item{P_intensity}{numeric Percentile used as threshold. Must be present in
-  the climatology. Default 10.}
+the climatology. Default 10.}
+
 \item{duration}{integer Minimum number of consecutive critical days that
-  makes a cold wave. Default 3.}
+makes a cold wave. Default 3.}
+
 \item{time_reference}{character \code{"DAY"} (daily climatology, default)
-  or \code{"MON"} (monthly climatology).}
+or \code{"MON"} (monthly climatology).}
+
 \item{months}{numeric Months in which critical days are searched. Default
-  \code{c(11, 12, 1, 2, 3)} (November-March). \code{NULL} uses all months.}
+\code{c(11, 12, 1, 2, 3)} (November-March). \code{NULL} uses all months.}
 }
 \value{
 A data.frame with columns \code{date}, \code{mese},

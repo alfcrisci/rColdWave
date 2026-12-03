@@ -4,18 +4,32 @@
 \alias{csdi}
 \title{Cold Spell Duration Index (ETCCDI CSDI)}
 \usage{
-csdi(data, yiniclim = 1981, yfinclim = 2010, pct = 10, min_length = 6, window_days = 2, spells_can_span_years = FALSE)
+csdi(
+  data,
+  yiniclim = 1981,
+  yfinclim = 2010,
+  pct = 10,
+  min_length = 6,
+  window_days = 2,
+  spells_can_span_years = FALSE
+)
 }
 \arguments{
 \item{data}{data.frame Daily series with columns \code{date} and \code{tmin}.}
+
 \item{yiniclim}{numeric First year of the reference period. Default 1981
-  (ETCCDI uses 1961-1990).}
+(ETCCDI uses 1961-1990).}
+
 \item{yfinclim}{numeric Last year of the reference period. Default 2010.}
+
 \item{pct}{numeric Percentile threshold. Default 10.}
+
 \item{min_length}{integer Minimum spell length. Default 6.}
+
 \item{window_days}{integer Half width of the window. Default 2 (5 days).}
+
 \item{spells_can_span_years}{logical If \code{FALSE} (default, as in
-  climdex) a spell is cut at 31 December.}
+climdex) a spell is cut at 31 December.}
 }
 \value{
 A data.frame with \code{year} and \code{CSDI} (days).

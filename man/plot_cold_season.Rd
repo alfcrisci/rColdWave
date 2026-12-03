@@ -8,10 +8,14 @@ plot_cold_season(cw, season, months = c(11, 12, 1, 2, 3), main = NULL, ...)
 }
 \arguments{
 \item{cw}{data.frame Output of \code{\link{calculate_CWdays}}.}
+
 \item{season}{character Cold season, e.g. \code{"1984/1985"}
-  (see \code{\link{cold_season}}).}
+(see \code{\link{cold_season}}).}
+
 \item{months}{numeric Months shown. Default \code{c(11, 12, 1, 2, 3)}.}
+
 \item{main}{character Title. Default builds one from season and method.}
+
 \item{...}{Further arguments passed to \code{\link[graphics]{plot}}.}
 }
 \value{

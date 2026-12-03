@@ -8,9 +8,12 @@ wind_chill(t, v, units = c("ms", "kmh"), digits = 1)
 }
 \arguments{
 \item{t}{numeric Air temperature (degrees C).}
+
 \item{v}{numeric Wind speed (m/s, as in the \code{vmed} column used by the
-  package). Use \code{units = "kmh"} if it is already in km/h.}
+package). Use \code{units = "kmh"} if it is already in km/h.}
+
 \item{units}{character Units of \code{v}: \code{"ms"} (default) or \code{"kmh"}.}
+
 \item{digits}{integer Rounding digits. Default 1.}
 }
 \value{
@@ -27,12 +30,12 @@ The formula is defined for \eqn{T \le 10} degrees C and
 \eqn{V > 4.8} km/h; outside that range the air temperature is returned
 unchanged.
 }
+\examples{
+wind_chill(-5, 5)          # -5 degrees C with 5 m/s of wind
+wind_chill(c(0, 12), c(10, 10))
+}
 \references{
 Osczevski R., Bluestein M. (2005). The new wind chill
   equivalent temperature chart. Bulletin of the American Meteorological
   Society, 86(10), 1453-1458.
-}
-\examples{
-wind_chill(-5, 5)          # -5 degrees C with 5 m/s of wind
-wind_chill(c(0, 12), c(10, 10))
 }

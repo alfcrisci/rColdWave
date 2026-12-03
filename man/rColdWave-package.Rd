@@ -22,4 +22,21 @@ Typical workflow:
 \code{\link{csdi}} gives the ETCCDI Cold Spell Duration Index and
 \code{\link{wind_chill}} the wind chill temperature.
 }
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://github.com/alfcrisci/rColdWave}
+  \item Report bugs at \url{https://github.com/alfcrisci/rColdWave/issues}
+}
+
+}
+\author{
+\strong{Maintainer}: Alfonso Crisci \email{alfonso.crisci@cnr.it}
+
+Authors:
+\itemize{
+  \item Alfonso Crisci \email{alfonso.crisci@cnr.it}
+}
+
+}
 \keyword{internal}
