@@ -1,0 +1,32 @@
+Package: rColdWave
+Type: Package
+Title: Cold-Wave Day Classifier in R
+Version: 0.1.0
+Date: 2026-12-03
+Authors@R: c(
+    person("Alfonso", "Crisci", role = c("aut", "cre"), email = "alfonso.crisci@cnr.it")
+  )
+Description: Functions to detect and classify cold days and cold waves
+    (cold spells) in daily meteorological time series. Thresholds are
+    station-specific percentiles of a reference climatology (daily, with a
+    moving window, or monthly). Cold days can be defined on minimum, maximum
+    or mean air temperature, on the wind chill temperature, or on a
+    combination of minimum and maximum temperature. The package also
+    summarises cold-wave events (duration, minimum value, severity as
+    degree-days below threshold) and computes the ETCCDI Cold Spell Duration
+    Index (CSDI). It is the cold-side companion of 'rHeatWave'.
+License: MIT + file LICENSE
+URL: https://github.com/alfcrisci/rColdWave
+BugReports: https://github.com/alfcrisci/rColdWave/issues
+Depends: R (>= 3.5.0)
+Imports:
+    graphics,
+    grDevices,
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+LazyData: true
+Encoding: UTF-8
+RoxygenNote: 7.3.1
