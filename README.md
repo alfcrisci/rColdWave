@@ -84,4 +84,4 @@ Event severity is the sum of the daily deficits below the threshold
 
 ## License
 
-MIT
+GPL-3. See the [LICENSE](LICENSE) file.
