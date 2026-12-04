@@ -1,5 +1,7 @@
 # rColdWave <img src="man/figures/logo.png" align="right" height="139" alt="rColdWave logo" />
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24795669.svg)](https://doi.org/10.5281/zenodo.24795669)
+
 R package to detect and classify **cold days** and **cold waves** (cold spells)
 in a generic daily meteorological time series. It is the cold-side companion
 of [rHeatWave](https://github.com/alfcrisci/rHeatWave).
